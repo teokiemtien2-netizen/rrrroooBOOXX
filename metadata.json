@@ -1,0 +1,6 @@
+{
+  "name": "BloxArchive — Kho 423 Game Roblox 3D",
+  "description": "Tổng hợp đầy đủ 423 tựa game Roblox từ kho GitHub Uncopylocked với trình chạy 3D trực tiếp trong trình duyệt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
